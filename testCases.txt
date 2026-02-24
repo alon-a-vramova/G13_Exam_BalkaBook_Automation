@@ -1,0 +1,95 @@
+#001 Valid Registration
+email = testuser_ + timestamp + @gmail.com
+password = TestPass123
+
+Pre-condition:
+User is not logged in.
+User is on the home page https://balka-book.com/ua/
+
+Steps:
+1. Click on the "Login" icon in the header.
+2. Click on the "Registration" link in the modal window.
+3. Enter name into the "Name" field.
+4. Enter <email> into the "E-mail" field.
+5. Enter <password> into the "Password" field.
+6. Click the "Register" button.
+
+Expected results:
+- User is successfully registered and automatically logged in.
+- Success message or "My Account" page is displayed.
+
+Post-condition:
+Close the browser.
+
+-------------------------------------------------
+
+#002 Success Sign Out
+Pre-condition:
+User is logged in (using credentials from #001).
+
+Steps:
+1. Click on the "My Account" icon in the header.
+2. Click on the "Logout" button in the menu.
+
+Expected results:
+- User is logged out.
+- "Login" button is visible in the header again.
+
+Post-condition:
+Close the browser.
+
+-------------------------------------------------
+
+#003 Search Product by Name
+search_query = "Java"
+
+Steps:
+1. Open home page https://balka-book.com/ua/
+2. Enter <search_query> into the search input field.
+3. Press "Enter" or click the search icon (magnifying glass).
+
+Expected results:
+- Search results page is opened.
+- Found products contain the word "Java" in their titles.
+
+Post-condition:
+Close the browser.
+
+-------------------------------------------------
+
+#004 Add Product to Cart
+
+Steps:
+1. Open the Login page (as a starting point).
+2. Enter "Java" into the search field and click the "Search" button.
+3. Find the specific book "Head First. Java. Легкий для сприйняття довідник." in the results.
+4. Click the "Buy" (Купити) button for this specific book.
+
+Expected results:
+- The side cart panel (basket-layer) automatically opens.
+- The cart header displays the text containing "1" (confirming one item added).
+
+Post-condition:
+Close the browser.
+
+-------------------------------------------------
+
+#005: Remove Product from Cart
+
+Pre-condition:
+Book is already added to the cart (using steps from #004).
+
+Steps:
+1. With the cart panel open, click the "x" (Close/Remove) icon next to the book.
+2. In the confirmation pop-up, click the "Так" (Yes) button.
+
+Expected results:
+- The product disappears from the list.
+- The cart displays a message "Ваш кошик порожній" (or the item count returns to 0).
+
+Post-condition:
+Close the browser.
+
+-------------------------------------------------
+
+
